@@ -1,4 +1,4 @@
-# Jainam Shah — Portfolio & Resume
+# Jainam Shah — Portfolio
 
 Live site: [jainam5hah.github.io](https://jainam5hah.github.io/)
 
@@ -84,7 +84,7 @@ Useful meta tags for Jainam Shah's GitHub Pages portfolio:
       {
         "@type": "WebSite",
         "url": "https://jainam5hah.github.io/",
-        "name": "Jainam Shah — Portfolio & Resume"
+        "name": "Jainam Shah — Portfolio"
       }
     ]
   }
